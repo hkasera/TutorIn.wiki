@@ -14,7 +14,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : http://myjson.com/sv9b7
+      **Response Format** : https://api.myjson.com/bins/1fjvgj
 
       `http://binwatch-ghci.rhcloud.com/get/tutor/1`
 
