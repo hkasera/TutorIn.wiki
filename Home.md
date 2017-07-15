@@ -69,15 +69,3 @@ Welcome to the TutorIn wiki!
 
       `http://binwatch-ghci.rhcloud.com/get/tutee/3/tutor/4/time`
 
-### 6. GET all preferences  
-        
-  * Returns all the subject categories (default limit 15)
-
-      **URL**             : [BASE_URL]/get/bins
-
-      **METHOD**          : GET
-
-      **Response Format** : https://api.myjson.com/bins/3omdc
-
-      `http://binwatch-ghci.rhcloud.com/get/bins`
-
