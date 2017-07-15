@@ -8,7 +8,7 @@ Welcome to the TutorIn wiki!
 
 ### 1. GET tutor/tutee ID  
         
-  * Returns all the subject categories (default limit 15)
+  * Returns the tutor/tutee profile (default limit 15)
 
       **URL**             : [BASE_URL]/get/tutor/id OR [BASE_URL]/get/tutee/id
 
@@ -23,7 +23,43 @@ Welcome to the TutorIn wiki!
         
   * Returns all the subject categories
 
+      **URL**             : [BASE_URL]/get/categories
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins`
+
+### 2. GET all subject preferences corresponding to a particular tutor/tutee  
+        
+  * Returns all the subject categories (default limit 15)
+
+      **URL**             : [BASE_URL]/get/id/preferences
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins`
+ 
+### 2. GET all subject preferences  
+        
+  * Returns all the subject categories (default limit 15)
+
       **URL**             : [BASE_URL]/get/bins
+
+      **METHOD**          : GET
+
+      **Response Format** : https://api.myjson.com/bins/3omdc
+
+      `http://binwatch-ghci.rhcloud.com/get/bins`
+
+### 2. GET all available timeslots for a tutor
+        
+  * Returns all the subject categories (default limit 15)
+
+      **URL**             : [BASE_URL]/get/id/time
 
       **METHOD**          : GET
 
@@ -42,4 +78,4 @@ Welcome to the TutorIn wiki!
       **Response Format** : https://api.myjson.com/bins/3omdc
 
       `http://binwatch-ghci.rhcloud.com/get/bins`
- 
+
