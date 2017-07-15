@@ -19,7 +19,7 @@ Welcome to the TutorIn wiki!
       `http://binwatch-ghci.rhcloud.com/get/bins`
 
 
-### 1. GET all categories  
+### 1. GET all subject categories  
         
   * Returns all the subject categories
 
@@ -27,7 +27,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/sv9b7
+      **Response Format** : https://api.myjson.com/bins/dg4qr
 
       `http://binwatch-ghci.rhcloud.com/get/bins`
 
@@ -43,13 +43,15 @@ Welcome to the TutorIn wiki!
 
       `http://binwatch-ghci.rhcloud.com/get/bins`
  
-### 2. GET all subject preferences  
+### 2. GET filtered tutors  
         
   * Returns all the subject categories (default limit 15)
 
       **URL**             : [BASE_URL]/get/bins
 
       **METHOD**          : GET
+
+      **QUERY PARAMS**    : [ area: <>, category: <>, mode: <online,offline> ]
 
       **Response Format** : https://api.myjson.com/bins/3omdc
 
