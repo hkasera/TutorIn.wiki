@@ -14,7 +14,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/cyzgj
+      **Response Format** : https://api.myjson.com/bins/9ztfn
 
       `http://tutorin-ghci.rhcloud.com/get/tutor/1`
 
@@ -26,7 +26,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/cyzgj
+      **Response Format** : https://api.myjson.com/bins/9ztfn
 
       `http://tutorin-ghci.rhcloud.com/get/tutor/1`
 
@@ -39,7 +39,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/dg4qr
+      **Response Format** : https://api.myjson.com/bins/1ab9c3
 
       `http://tutorin-ghci.rhcloud.com/get/categories`
 
@@ -51,7 +51,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/dg4qr
+      **Response Format** : https://api.myjson.com/bins/1ab9c3
 
       `http://tutorin-ghci.rhcloud.com/get/tutor/1/preferences`
  
@@ -65,7 +65,7 @@ Welcome to the TutorIn wiki!
 
       **QUERY PARAMS**    : [ area: <>, category: <>, mode: <online,offline> ]
 
-      **Response Format** : http://myjson.com/sv9b7
+      **Response Format** : https://api.myjson.com/bins/9ztfn
 
       `http://tutorin-ghci.rhcloud.com/get/tutee/1/tutors`
 
