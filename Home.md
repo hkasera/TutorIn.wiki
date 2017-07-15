@@ -14,7 +14,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/1fjvgj
+      **Response Format** : https://api.myjson.com/bins/cyzgj
 
       `http://tutorin-ghci.rhcloud.com/get/tutor/1`
 
@@ -39,7 +39,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/dg4q
+      **Response Format** : https://api.myjson.com/bins/dg4qr
 
       `http://tutorin-ghci.rhcloud.com/get/tutor/1/preferences`
  
