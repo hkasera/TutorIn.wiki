@@ -97,11 +97,22 @@ Welcome to the TutorIn wiki!
         
   * Returns the session with this id (default limit 15)
 
-      **URL**             : [BASE_URL]/get/session-id
+      **URL**             : [BASE_URL]/get/session/id
 
       **METHOD**          : GET
 
       **Response Format** : https://api.myjson.com/bins/f8fk3
 
-      `http://tutorin-ghci.rhcloud.com/get/session-id`
+      `http://tutorin-ghci.rhcloud.com/get/session/id`
 
+### 9. UPDATE a session for a tutor/tutee
+        
+  * Updates the session with this id (default limit 15)
+
+      **URL**             : [BASE_URL]/post/session/id
+
+      **METHOD**          : POST
+
+      **Response Format** : https://api.myjson.com/bins/f8fk3
+
+      `http://tutorin-ghci.rhcloud.com/post/session/id`
