@@ -16,10 +16,10 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : http://myjson.com/sv9b7
 
-      `http://binwatch-ghci.rhcloud.com/get/bins`
+      `http://binwatch-ghci.rhcloud.com/get/tutor/1`
 
 
-### 1. GET all subject categories  
+### 2. GET all subject categories  
         
   * Returns all the subject categories
 
@@ -29,25 +29,25 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/dg4qr
 
-      `http://binwatch-ghci.rhcloud.com/get/bins`
+      `http://binwatch-ghci.rhcloud.com/get/categories`
 
-### 2. GET all subject preferences corresponding to a particular tutor/tutee  
+### 3. GET all subject preferences corresponding to a particular tutor/tutee  
         
   * Returns all the subject categories (default limit 15)
 
-      **URL**             : [BASE_URL]/get/id/preferences
+      **URL**             : [BASE_URL]/get/tutor/id/preferences
 
       **METHOD**          : GET
 
       **Response Format** : https://api.myjson.com/bins/3omdc
 
-      `http://binwatch-ghci.rhcloud.com/get/bins`
+      `http://binwatch-ghci.rhcloud.com/get/tutor/1/preferences`
  
-### 2. GET filtered tutors  
+### 4. GET filtered tutors  
         
   * Returns all the subject categories (default limit 15)
 
-      **URL**             : [BASE_URL]/get/bins
+      **URL**             : [BASE_URL]/get/tutee/id/tutors
 
       **METHOD**          : GET
 
@@ -55,21 +55,21 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/3omdc
 
-      `http://binwatch-ghci.rhcloud.com/get/bins`
+      `http://binwatch-ghci.rhcloud.com/get/tutee/1/tutors`
 
-### 2. GET all available timeslots for a tutor
+### 5. GET all available timeslots for a tutor
         
   * Returns all the subject categories (default limit 15)
 
-      **URL**             : [BASE_URL]/get/id/time
+      **URL**             : [BASE_URL]/get/tutee/id/tutor/id/time
 
       **METHOD**          : GET
 
       **Response Format** : https://api.myjson.com/bins/3omdc
 
-      `http://binwatch-ghci.rhcloud.com/get/bins`
+      `http://binwatch-ghci.rhcloud.com/get/tutee/3/tutor/4/time`
 
-### 2. GET all preferences  
+### 6. GET all preferences  
         
   * Returns all the subject categories (default limit 15)
 
