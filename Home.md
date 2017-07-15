@@ -39,7 +39,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/3omdc
+      **Response Format** : https://api.myjson.com/bins/dg4q
 
       `http://binwatch-ghci.rhcloud.com/get/tutor/1/preferences`
  
@@ -53,7 +53,7 @@ Welcome to the TutorIn wiki!
 
       **QUERY PARAMS**    : [ area: <>, category: <>, mode: <online,offline> ]
 
-      **Response Format** : https://api.myjson.com/bins/3omdc
+      **Response Format** : http://myjson.com/sv9b7
 
       `http://binwatch-ghci.rhcloud.com/get/tutee/1/tutors`
 
@@ -65,7 +65,7 @@ Welcome to the TutorIn wiki!
 
       **METHOD**          : GET
 
-      **Response Format** : https://api.myjson.com/bins/3omdc
+      **Response Format** : https://api.myjson.com/bins/f8fk3
 
       `http://binwatch-ghci.rhcloud.com/get/tutee/3/tutor/4/time`
 
