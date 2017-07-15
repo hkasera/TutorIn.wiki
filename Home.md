@@ -16,7 +16,7 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/1fjvgj
 
-      `http://binwatch-ghci.rhcloud.com/get/tutor/1`
+      `http://tutorin-ghci.rhcloud.com/get/tutor/1`
 
 
 ### 2. GET all subject categories  
@@ -29,7 +29,7 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/dg4qr
 
-      `http://binwatch-ghci.rhcloud.com/get/categories`
+      `http://tutorin-ghci.rhcloud.com/get/categories`
 
 ### 3. GET all subject preferences corresponding to a particular tutor/tutee  
         
@@ -41,7 +41,7 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/dg4q
 
-      `http://binwatch-ghci.rhcloud.com/get/tutor/1/preferences`
+      `http://tutorin-ghci.rhcloud.com/get/tutor/1/preferences`
  
 ### 4. GET filtered tutors  
         
@@ -55,7 +55,7 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : http://myjson.com/sv9b7
 
-      `http://binwatch-ghci.rhcloud.com/get/tutee/1/tutors`
+      `http://tutorin-ghci.rhcloud.com/get/tutee/1/tutors`
 
 ### 5. GET all available timeslots for a tutor
         
@@ -67,5 +67,5 @@ Welcome to the TutorIn wiki!
 
       **Response Format** : https://api.myjson.com/bins/f8fk3
 
-      `http://binwatch-ghci.rhcloud.com/get/tutee/3/tutor/4/time`
+      `http://tutorin-ghci.rhcloud.com/get/tutee/3/tutor/4/time`
 
